@@ -20,13 +20,16 @@ A small question-answering tool. It reads your text documents, finds the paragra
 
 ## Setup
 
-1. Install the libraries: pip install -r requirements.txt
+1. Install the libraries:
+   pip install -r requirements.txt
 
-2. Create a file named `.env` in the project folder, with one line: GROQ_API_KEY=your_key_here
+3. Create a file named `.env` in the project folder, with one line:
+    GROQ_API_KEY=your_key_here
 
    Get a key from the Groq console.
 
-## Run it python doc_qa.py
+## Run it 
+python doc_qa.py
 
 To change the question, edit the `question` line in `doc_qa.py`.
 
