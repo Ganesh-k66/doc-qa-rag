@@ -11,19 +11,22 @@ A small question-answering tool. It reads your text documents, finds the paragra
 ## Project files
 
 - `doc_qa.py`: the main program.
-- '.env' :  api key
 - `chunks.py`: reads and splits the documents.
 - `retrieval.py`: scores paragraphs against the question.
 - `ask_once.py`: a short test that sends one question to the model.
 - `agent.py`: an experiment in which the model chooses between a document search and a calculator. It's less reliable than `doc_qa.py`.
 - `docs/`: the source documents.
+- `.env`: holds your Groq API key. Create it yourself and never upload it.
 
 ## Setup
 
-1. Install the libraries:
+1. Install the libraries: pip install -r requirements.txt
 
-pip install -r requirements.txt
+2. Create a file named `.env` in the project folder, with one line: GROQ_API_KEY=your_key_here
 
+   Get a key from the Groq console.
+
+## Run it python doc_qa.py
 
 To change the question, edit the `question` line in `doc_qa.py`.
 
